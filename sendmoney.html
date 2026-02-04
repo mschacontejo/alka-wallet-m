@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alke Wallet - Enviar Dinero</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-light">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+      <a class="navbar-brand" href="menu.html">← Menú</a>
+    </div>
+  </nav>
+
+  <div class="container mt-5">
+    <div class="row justify-content-center">
+      <div class="col-md-8">
+        <div class="card shadow">
+          <div class="card-header bg-warning text-dark text-center">
+            <h3>Enviar Dinero</h3>
+          </div>
+          <div class="card-body">
+            <div class="mb-3">
+              <label class="form-label">Seleccionar Contacto</label>
+              <select class="form-select" id="contactoSeleccionado">
+                <option value="">Elige un contacto...</option>
+              </select>
+              <button class="btn btn-outline-primary mt-2" data-bs-toggle="modal" data-bs-target="#modalContacto" id="btnAgregar">+ Agregar Contacto</button>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Monto a Enviar</label>
+              <div class="input-group">
+                <span class="input-group-text">$</span>
+                <input type="number" class="form-control" id="montoEnviar" min="1">
+              </div>
+            </div>
+            <button class="btn btn-warning w-100" id="realizarTransferencia">Realizar Transferencia</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalContacto" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Nuevo Contacto</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <form id="formContacto">
+            <div class="mb-3">
+              <label class="form-label">Alias</label>
+              <input type="text" class="form-control" id="alias" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">CBU</label>
+              <input type="text" class="form-control" id="cbu" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Banco</label>
+              <select class="form-select" id="banco">
+                <option>BBVA</option>
+                <option>Santander</option>
+                <option>BancoEstado</option>
+              </select>
+            </div>
+          </form>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+          <button type="button" class="btn btn-primary" id="guardarContacto">Guardar Contacto</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

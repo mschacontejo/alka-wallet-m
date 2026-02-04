@@ -1,0 +1,92 @@
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css');
+
+:root {
+  --primary: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --success: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+  --warning: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  --dark: #1a1a2e;
+  --light: rgba(255,255,255,0.1);
+  --shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 100vh;
+}
+
+.navbar {
+  background: var(--primary) !important;
+  box-shadow: var(--shadow);
+}
+.navbar-brand {
+  font-weight: 800;
+  font-size: 1.8rem;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.card {
+  backdrop-filter: blur(20px);
+  background: rgba(255,255,255,0.9);
+  border: 1px solid var(--light);
+  border-radius: 25px;
+  box-shadow: var(--shadow);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 30px 60px rgba(0,0,0,0.2);
+}
+
+.btn {
+  border-radius: 15px;
+  font-weight: 600;
+  padding: 12px 30px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+.btn-primary { background: var(--primary); border: none; }
+.btn-success { background: var(--success); border: none; }
+.btn-warning { background: var(--warning); border: none; }
+.btn-outline-primary {
+  border-color: var(--primary);
+  color: #667eea;
+}
+.btn-outline-primary:hover { background: var(--primary); }
+
+#saldoValor {
+  font-size: 4rem;
+  font-weight: 900;
+  background: var(--success);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.table-dark {
+  background: var(--primary) !important;
+}
+
+.form-control {
+  border-radius: 12px;
+  border: 2px solid #e9ecef;
+  transition: border-color 0.3s ease;
+}
+.form-control:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.card { animation: fadeInUp 0.6s ease; }
+
+/* Icons en botones */
+.btn-lg i { margin-right: 8px; }

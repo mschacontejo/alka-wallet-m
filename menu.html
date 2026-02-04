@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alke Wallet - Menú</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+      <a class="navbar-brand" href="#">Alke Wallet</a>
+      <div class="navbar-nav ms-auto">
+        <a class="nav-link" href="transactions.html">Movimientos</a>
+      </div>
+    </div>
+  </nav>
+  <div class="container mt-5">
+    <div class="row justify-content-center">
+      <div class="col-md-8">
+        <div class="card shadow">
+          <div class="card-header bg-primary text-white text-center">
+            <h2>Tu saldo</h2>
+          </div>
+          <div class="card-body text-center p-5">
+            <h1 id="saldo">$<span id="saldoValor">10.000</span></h1>
+            <div class="row mt-4">
+              <div class="col-md-4 mb-3">
+                <a href="deposit.html" class="btn btn-success w-100 btn-lg">Depositar</a>
+              </div>
+              <div class="col-md-4 mb-3">
+                <a href="sendmoney.html" class="btn btn-warning w-100 btn-lg">Enviar Dinero</a>
+              </div>
+              <div class="col-md-4 mb-3">
+                <a href="transactions.html" class="btn btn-info w-100 btn-lg">Últimos Movimientos</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
